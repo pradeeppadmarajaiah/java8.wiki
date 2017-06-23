@@ -14,3 +14,9 @@ http://www.journaldev.com/2800/java-8-date-localdate-localdatetime-instant
 
 https://github.com/pradeeppadmarajaiah/java8/blob/master/src/com/bitiknow/date/LocalDateTimeTry.java
 
+
+https://stackoverflow.com/questions/29750861/convert-between-localdate-and-sql-date
+
+
+
+
